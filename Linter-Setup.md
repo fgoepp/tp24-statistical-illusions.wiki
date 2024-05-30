@@ -5,9 +5,11 @@ Der tidyverse Styleguide ist sowohl im Styler, als auch im Lintr package standar
 a. über die Addins Schaltfläche in R Studio:
 
 i. Addins Schaltfläche in R Studio suchen 
+
 ![image](https://github.com/fgoepp/tp24-statistical-illusions/assets/140244580/5a642b87-0e6f-40a0-9ba9-bd7a79b8ecfb)
 
 ii. Lintr bzw Styler suchen und gewünschte Aktion aussuchen 
+
 ![image](https://github.com/fgoepp/tp24-statistical-illusions/assets/140244580/609e12c5-a99f-4747-97ef-dd95d0b1cbed)
 
 b. Befehle in der Konsole verwenden: 
