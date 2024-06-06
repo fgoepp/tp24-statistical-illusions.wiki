@@ -1,4 +1,39 @@
-Welcome to the tp24-statistical-illusions wiki!
+# Welcome to the tp24-statistical-illusions wiki!
 
-- Anzahl der Reviewer: Abhängig von der komplexität und unsicherheit 1 bis 2
-- Branch namen in voller länge/ohne Abkürzungen
+# 1. Overview
+
+**Project Aim:**
+The goal of this project is to create a Shiny App in R, showcasing various statistical illusions for use in university statistics lectures.
+
+**Project Description:**
+This Shiny App will provide interactive demonstrations of different statistical illusions, helping students understand and visualize complex statistical concepts. The app will include modules such as the Monty Hall Problem, Simpson's Paradox, St. Petersburg Paradox, and more.
+
+# 2. Getting Started
+
+**Prerequisites:**
+
+    `R (version >= 4.0)`
+    `RStudio (recommended)`
+    `Shiny package in R (install.packages("shiny"))`
+
+**Installation:**
+
+Clone the repository:
+
+`git clone https://github.com/fgoepp/tp24-statistical-illusions.git`
+
+
+Navigate to the project directory:
+
+`cd tp24-statistical-illusions`
+
+
+Install required R packages:
+
+
+`install.packages(c("shiny", "ggplot2", "dplyr"))`
+
+**Running the App:**
+
+Open app.R in RStudio.
+Click "Run App" in the top-right corner of the RStudio script edito
