@@ -36,4 +36,9 @@ Install required R packages:
 **Running the App:**
 
 Open app.R in RStudio.
-Click "Run App" in the top-right corner of the RStudio script edito
+Click "Run App" in the top-right corner of the RStudio script editor.
+
+# 4. Adding New Statistical Illusions
+
+To add your own statistical illusion to the Shiny App, follow these steps:
+...
