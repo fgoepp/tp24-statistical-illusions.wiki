@@ -64,7 +64,7 @@ Step 7:
 
 In `ui` block add your menuItem to the others
 
-`menuItem("Berkeleys Paradox", tabName = "app4", 
+`menuItem("Berkeleys Paradox", tabName = "app5", 
                icon = icon("pie-chart"))`
 
 Step 8:
@@ -77,7 +77,7 @@ Step 9:
 
 In `server` block add your app server to the others
 
-`app4Server("app4")`
+`app4Server("app5")`
 
 Step 10:
 
