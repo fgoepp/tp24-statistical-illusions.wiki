@@ -35,7 +35,7 @@ Copy that path and go back into RStudio console and execute `setwd("path/to/dire
 Step 5:
 
 After setting the working directory, you can create new R script, which includes the code for your new statistical illusion.
-Ideally, give it the name of your illusion e.g. `berkley_module.R` and save it in the `modules` directory of the project.
+Ideally, give it the name of your illusion e.g. `app5_module.R` and save it in the `modules` directory of the project.
 
 Step 6:
 
@@ -57,12 +57,12 @@ source("R/app1_module.R")
 source("R/app2_module.R")
 source("R/app3_module.R")
 source("R/app4_module.R")
-source("R/berkeley_module.R")
+source("R/app5_module.R")
 ```
 
 Step 7:
 
-In `ui` block add your menuItem to the others
+In `ui` block add your menuItem to the others. The name should be the name of your Illusion (e.g Berkeleys Paradox).
 
 `menuItem("Berkeleys Paradox", tabName = "app5", 
                icon = icon("pie-chart"))`
