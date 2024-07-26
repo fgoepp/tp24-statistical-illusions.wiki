@@ -71,7 +71,7 @@ Step 8:
 
 In `ui` block add your tabItem to the others
 
-`tabItem(tabName = "app5", app4UI("app5"))`
+`tabItem(tabName = "app5", app5UI("app5"))`
 
 Step 9: 
 
