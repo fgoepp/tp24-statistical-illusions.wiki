@@ -71,13 +71,13 @@ Step 8:
 
 In `ui` block add your tabItem to the others
 
-`tabItem(tabName = "app4", app4UI("app4"))`
+`tabItem(tabName = "app5", app4UI("app5"))`
 
 Step 9: 
 
 In `server` block add your app server to the others
 
-`app4Server("app5")`
+`app5Server("app5")`
 
 Step 10:
 
