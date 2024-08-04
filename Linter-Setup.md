@@ -1,22 +1,20 @@
-Der tidyverse Styleguide ist sowohl im Styler, als auch im Lintr package standardmäßig implementiert. Wir können diese beiden packages also ohne größere Setup-Hürden verwenden. Der Lintr dient dabei zu Kontrolle des eigenen Codes, der Styler zum automatisierten nachjustieren.
-1. Packages installieren: install.packages(c("styler", "lintr"))
-2. Den lintr bzw styler aufrufen (Wichtig: Die Datei immer zuerst speichern, da sonst die letzte gespeicherte Version überprüft wird):
+The tidyverse styleguide, according to which we are orientating ourselves, is implemented as part of the R packages "lintr" and "styler". Hence, we can use those packages without larger setup barriers. We use the lintr to control whether our written code aligns with the styleguide while the styler actively styles the file automatically.
+1. Install the packages: `install.packages(c("styler", "lintr"))`
+2. Call the lintr and styler (Caution: You need to save your file **before** using the lintr to evaluate the current state):
 
-   a. über die Addins Schaltfläche in R Studio:
+   a. By using the addins button in R Studio:
 
-      i. Addins Schaltfläche in R Studio suchen 
+      i. Search for the addins button:
 
       ![image](https://github.com/fgoepp/tp24-statistical-illusions/assets/140244580/5a642b87-0e6f-40a0-9ba9-bd7a79b8ecfb)
 
-      ii. Lintr bzw Styler suchen und gewünschte Aktion aussuchen 
+      ii. Search for lintr/ styler and choose your action from the dropdown menu:
 
       ![image](https://github.com/fgoepp/tp24-statistical-illusions/assets/140244580/609e12c5-a99f-4747-97ef-dd95d0b1cbed)
 
-   b. Befehle in der Konsole verwenden: 
-* lintr:::addin_lint() fürs überprüfen des Stils des aktuellen Dokuments
-* lintr:::addin_lint_package() fürs überprüfen des Stils des aktuellen Packages
-* styler:::style_active_file() um das aktuelle Dokument nach dem Styleguide zu formatieren
-* styler:::style_active_pkg() um das aktuelle Package nach dem Syleguide zu formatieren
-* styler:::set_style_transformers() um den Stil anzupassen, auf dem der Styleguide basieren soll (Standard: tidyverse_style())
-
+   b. By using commands in the R console:
+* lintr:::addin_lint() to check whether the style of the current document aligns with the desired tidyverse style
+* lintr:::addin_lint_package() to check whether the style of the current package aligns with the desired tidyverse style
+* styler:::style_active_file() to style the current document in terms of the tidyverse styleguide
+* styler:::style_active_pkg() to style the current package in terms of the tidyverse styleguide
 
